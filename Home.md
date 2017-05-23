@@ -1,12 +1,12 @@
 ## C#스터디 정리
 
-* [닷넷프레임웍크 및 개발환경의 이해](paul-csharp-1.dotnet)
-* [C# 기본 문법](paul-csharp-2.basic)
-* [C# 클래스 문법](paul-csharp-3.class)
-* [BCL (Base Class Library)](paul-csharp-4.bcl)
-* [이벤트, Delegate, Lambda, LINQ](paul-csharp-5.event)
-* [쓰레드, 태스크](paul-csharp-6.task)
-* [C# 변화(4.0, 5.0, 6.0)](paul-csharp-evolution)
+* [닷넷프레임웍크 및 개발환경의 이해](csharp-1.dotnet)
+* [C# 기본 문법](csharp-2.basic)
+* [C# 클래스 문법](csharp-3.class)
+* [BCL (Base Class Library)](csharp-4.bcl)
+* [이벤트, Delegate, Lambda, LINQ](csharp-5.event)
+* [쓰레드, 태스크](csharp-6.task)
+* [C# 변화(4.0, 5.0, 6.0)](csharp-evolution)
 
 ## C# Coding Style
 * [Coding Style](coding_guide)
