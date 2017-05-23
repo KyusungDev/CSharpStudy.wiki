@@ -36,7 +36,7 @@ p.Output(age: 5, name: "Tom", address: "Tibet");
 p.Output(name: "Tom");
 ```
 
-## : dynamic 예약어
+## dynamic 예약어
 `dynamic`은 프로그램 실행 시에 결정되는 동적 타입이다.
 동적 타입은 실행 중에 다른 타입의 객체와도 연결이 가능한 타입을 말한다.
 
