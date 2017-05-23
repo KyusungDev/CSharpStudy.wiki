@@ -1,5 +1,5 @@
 ## MVVM (Model – View – ViewModel) 
-Model, View, ViewModel로 구성된 애플리케이션 구조 패턴
+Model, View, ViewModel로 구성된 애플리케이션 구조 패턴  
 2005년 Microsoft의 John Gossman이 자신의 블로그에 WPF와 SilverLight의 아키텍쳐중 하나로 공개
 
 ## MVVM 패턴의 구성 요소
