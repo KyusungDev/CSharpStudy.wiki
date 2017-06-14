@@ -31,4 +31,5 @@
 * [Git Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [Harupad Markdown](http://pad.haroopress.com/page.html?f=syntax)
 
-
+## 동영상
+* [Visual Studio를 사용하는 비주얼 개발자를 위한 Tips & Tricks](https://channel9.msdn.com/Events/TechDays/TDK2015/T2-3)
